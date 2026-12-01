@@ -75,7 +75,7 @@ Listen 8089
 
 ## 🔹 Step 4: Start and enable Apache service
 
-```bash
+```console
 systemctl start httpd
 systemctl enable httpd
 systemctl status httpd
@@ -84,7 +84,7 @@ systemctl status httpd
 **Purpose**: Start Apache service, enable auto-start on boot, and verify it's running.
 
 **Expected Output**:
-```
+```console
 ● httpd.service - The Apache HTTP Server
    Loaded: loaded
    Active: active (running)
@@ -180,22 +180,22 @@ systemctl status mariadb
 ```
 
 ---
+# 🎨 STYLE 1: Blockquote + Inline Code (Cleanest — No Copy Button on Output)
 
 ## 🔹 Step 10: Access MariaDB as root
 
-```console
+```bash
 mysql -u root
 ```
 
 **Purpose**: Access MariaDB command prompt as root user for database administration.
 
-**Expected Output**:
-```console
-Welcome to the MariaDB monitor.  Commands end with ; or \g.
-MariaDB [(none)]>
-```
+> **Expected Output**:  
+> `Welcome to the MariaDB monitor.  Commands end with ; or \g.`  
+> `MariaDB [(none)]>`
 
-**Note**: 🔑 Fresh MariaDB installations typically don't have a root password set initially.
+> [!TIP]
+> Fresh MariaDB installations typically don't have a root password set initially.
 
 ---
 
@@ -207,10 +207,7 @@ CREATE DATABASE kodekloud_db9;
 
 **Purpose**: Create a dedicated database for the WordPress application.
 
-**Expected Output**:
-```bash
-Query OK, 1 row affected (0.00 sec)
-```
+> **Expected Output**: `Query OK, 1 row affected (0.00 sec)`
 
 ---
 
@@ -222,10 +219,7 @@ CREATE USER 'kodekloud_joy'@'%' IDENTIFIED BY 'BruCStnMT5';
 
 **Purpose**: Create a database user that can connect from any host (%) with the specified password.
 
-**Expected Output**:
-```
-Query OK, 0 rows affected (0.00 sec)
-```
+> **Expected Output**: `Query OK, 0 rows affected (0.00 sec)`
 
 **User Details**:
 - **Username**: `kodekloud_joy`
@@ -242,10 +236,7 @@ GRANT ALL PRIVILEGES ON kodekloud_db9.* TO 'kodekloud_joy'@'%';
 
 **Purpose**: Grant comprehensive privileges on the WordPress database to the application user.
 
-**Expected Output**:
-```
-Query OK, 0 rows affected (0.00 sec)
-```
+> **Expected Output**: `Query OK, 0 rows affected (0.00 sec)`
 
 **Privileges Granted**: Full control over the `kodekloud_db9` database and all its tables.
 
@@ -259,12 +250,193 @@ FLUSH PRIVILEGES;
 
 **Purpose**: Reload the grant tables to ensure privilege changes take effect immediately.
 
-**Expected Output**:
-```
-Query OK, 0 rows affected (0.00 sec)
-```
+> **Expected Output**: `Query OK, 0 rows affected (0.00 sec)`
 
 ---
+---
+
+# 🎨 STYLE 2: GitHub Alert Box (`> [!NOTE]`)
+
+## 🔹 Step 10: Access MariaDB as root
+
+```bash
+mysql -u root
+```
+
+**Purpose**: Access MariaDB command prompt as root user for database administration.
+
+> [!NOTE]
+> **Expected Output:**
+> ```text
+> Welcome to the MariaDB monitor.  Commands end with ; or \g.
+> MariaDB [(none)]>
+> ```
+
+> [!TIP]
+> Fresh MariaDB installations typically don't have a root password set initially.
+
+---
+
+## 🔹 Step 11: Create WordPress database
+
+```sql
+CREATE DATABASE kodekloud_db9;
+```
+
+**Purpose**: Create a dedicated database for the WordPress application.
+
+> [!NOTE]
+> **Expected Output:** `Query OK, 1 row affected (0.00 sec)`
+
+---
+
+## 🔹 Step 12: Create database user with remote access
+
+```sql
+CREATE USER 'kodekloud_joy'@'%' IDENTIFIED BY 'BruCStnMT5';
+```
+
+**Purpose**: Create a database user that can connect from any host (%) with the specified password.
+
+> [!NOTE]
+> **Expected Output:** `Query OK, 0 rows affected (0.00 sec)`
+
+**User Details**:
+- **Username**: `kodekloud_joy`
+- **Host**: `%` (any host)
+- **Password**: `BruCStnMT5`
+
+---
+
+## 🔹 Step 13: Grant all privileges on the database
+
+```sql
+GRANT ALL PRIVILEGES ON kodekloud_db9.* TO 'kodekloud_joy'@'%';
+```
+
+**Purpose**: Grant comprehensive privileges on the WordPress database to the application user.
+
+> [!NOTE]
+> **Expected Output:** `Query OK, 0 rows affected (0.00 sec)`
+
+**Privileges Granted**: Full control over the `kodekloud_db9` database and all its tables.
+
+---
+
+## 🔹 Step 14: Apply privilege changes
+
+```sql
+FLUSH PRIVILEGES;
+```
+
+**Purpose**: Reload the grant tables to ensure privilege changes take effect immediately.
+
+> [!NOTE]
+> **Expected Output:** `Query OK, 0 rows affected (0.00 sec)`
+
+---
+---
+
+# 🎨 STYLE 3: Collapsible Dropdown (`<details>`)
+
+## 🔹 Step 10: Access MariaDB as root
+
+```bash
+mysql -u root
+```
+
+**Purpose**: Access MariaDB command prompt as root user for database administration.
+
+<details>
+<summary><b>Expected Output</b></summary>
+
+```text
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+MariaDB [(none)]>
+```
+</details>
+
+**Note**: 🔑 Fresh MariaDB installations typically don't have a root password set initially.
+
+---
+
+## 🔹 Step 11: Create WordPress database
+
+```sql
+CREATE DATABASE kodekloud_db9;
+```
+
+**Purpose**: Create a dedicated database for the WordPress application.
+
+<details>
+<summary><b>Expected Output</b></summary>
+
+```text
+Query OK, 1 row affected (0.00 sec)
+```
+</details>
+
+---
+
+## 🔹 Step 12: Create database user with remote access
+
+```sql
+CREATE USER 'kodekloud_joy'@'%' IDENTIFIED BY 'BruCStnMT5';
+```
+
+**Purpose**: Create a database user that can connect from any host (%) with the specified password.
+
+<details>
+<summary><b>Expected Output</b></summary>
+
+```text
+Query OK, 0 rows affected (0.00 sec)
+```
+</details>
+
+**User Details**:
+- **Username**: `kodekloud_joy`
+- **Host**: `%` (any host)
+- **Password**: `BruCStnMT5`
+
+---
+
+## 🔹 Step 13: Grant all privileges on the database
+
+```sql
+GRANT ALL PRIVILEGES ON kodekloud_db9.* TO 'kodekloud_joy'@'%';
+```
+
+**Purpose**: Grant comprehensive privileges on the WordPress database to the application user.
+
+<details>
+<summary><b>Expected Output</b></summary>
+
+```text
+Query OK, 0 rows affected (0.00 sec)
+```
+</details>
+
+**Privileges Granted**: Full control over the `kodekloud_db9` database and all its tables.
+
+---
+
+## 🔹 Step 14: Apply privilege changes
+
+```sql
+FLUSH PRIVILEGES;
+```
+
+**Purpose**: Reload the grant tables to ensure privilege changes take effect immediately.
+
+<details>
+<summary><b>Expected Output</b></summary>
+
+```text
+Query OK, 0 rows affected (0.00 sec)
+```
+</details>
+
 
 ## 🔹 Step 15: Exit MariaDB
 
