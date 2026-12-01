@@ -163,7 +163,7 @@ yum install -y mariadb-server
 
 ## 🔹 Step 9: Start and enable MariaDB service
 
-```bash
+```diff
 systemctl start mariadb
 systemctl enable mariadb
 systemctl status mariadb
@@ -183,7 +183,7 @@ systemctl status mariadb
 
 ## 🔹 Step 10: Access MariaDB as root
 
-```bash
+```console
 mysql -u root
 ```
 
