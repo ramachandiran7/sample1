@@ -172,7 +172,7 @@ systemctl status mariadb
 **Purpose**: Start MariaDB service, enable auto-start on boot, and verify it's running.
 
 **Expected Output**:
-```
+```diff
 ● mariadb.service - MariaDB 10.x database server
    Loaded: loaded
    Active: active (running)
@@ -190,7 +190,7 @@ mysql -u root
 **Purpose**: Access MariaDB command prompt as root user for database administration.
 
 **Expected Output**:
-```
+```console
 Welcome to the MariaDB monitor.  Commands end with ; or \g.
 MariaDB [(none)]>
 ```
@@ -208,7 +208,7 @@ CREATE DATABASE kodekloud_db9;
 **Purpose**: Create a dedicated database for the WordPress application.
 
 **Expected Output**:
-```
+```bash
 Query OK, 1 row affected (0.00 sec)
 ```
 
