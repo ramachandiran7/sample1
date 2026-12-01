@@ -276,6 +276,41 @@ mysql -u root
 > Fresh MariaDB installations typically don't have a root password set initially.
 
 ---
+### 1. Plain Code Block (No Syntax Highlighting)
+**Expected Output:**
+```
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+MariaDB [(none)]>
+```
+
+---
+
+### 2. Blockquote + Inline Code (No Code Box / No Copy Button)
+> **Expected Output:**  
+> `Welcome to the MariaDB monitor.  Commands end with ; or \g.`  
+> `MariaDB [(none)]>`
+
+---
+
+### 3. Collapsible Dropdown (`<details>`)
+<details>
+<summary><b>Expected Output</b></summary>
+
+```text
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+MariaDB [(none)]>
+```
+</details>
+
+---
+
+### 4. GitHub Alert Box (`> [!NOTE]`)
+> [!NOTE]
+> **Expected Output:**
+> ```text
+> Welcome to the MariaDB monitor.  Commands end with ; or \g.
+> MariaDB [(none)]>
+> ```
 
 ## 🔹 Step 11: Create WordPress database
 
